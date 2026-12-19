@@ -1,0 +1,138 @@
+{
+  "project": "Tugas Praktikum 6 - Aplikasi Streamlit Prediksi Suhu (Szeged Weather)",
+  "dataset": {
+    "name": "Szeged Weather 2006-2016",
+    "source": "https://www.kaggle.com/datasets/budincsevity/szeged-weather",
+    "rows": 96453,
+    "columns": 9
+  },
+  "target": "Temperature (C)",
+  "features": {
+    "numeric": [
+      "Humidity",
+      "Wind Speed (km/h)",
+      "Visibility (km)",
+      "Pressure (millibars)"
+    ],
+    "categorical": [
+      "Summary",
+      "Precip Type"
+    ],
+    "all": [
+      "Humidity",
+      "Wind Speed (km/h)",
+      "Visibility (km)",
+      "Pressure (millibars)",
+      "Summary",
+      "Precip Type"
+    ]
+  },
+  "model": {
+    "best_algorithm": "HistGradientBoostingRegressor",
+    "best_metrics": {
+      "model": "HistGradientBoostingRegressor",
+      "RMSE": 4.765782486642964,
+      "MAE": 3.70010400350688,
+      "R2": 0.7535496816005471
+    },
+    "all_candidates": [
+      {
+        "model": "LinearRegression",
+        "RMSE": 5.616619885472637,
+        "MAE": 4.576966774105732,
+        "R2": 0.6576967551180499
+      },
+      {
+        "model": "RandomForestRegressor",
+        "RMSE": 4.820558595122422,
+        "MAE": 3.670615912695966,
+        "R2": 0.7478519104535105
+      },
+      {
+        "model": "HistGradientBoostingRegressor",
+        "RMSE": 4.765782486642964,
+        "MAE": 3.70010400350688,
+        "R2": 0.7535496816005471
+      }
+    ],
+    "train_rows": 77162,
+    "test_rows": 19291,
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "library_versions": {
+    "python": "3.14.5",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.4.4",
+    "joblib": "1.6.0"
+  },
+  "category_options": {
+    "Summary": [
+      "Breezy",
+      "Breezy and Dry",
+      "Breezy and Foggy",
+      "Breezy and Mostly Cloudy",
+      "Breezy and Overcast",
+      "Breezy and Partly Cloudy",
+      "Clear",
+      "Dangerously Windy and Partly Cloudy",
+      "Drizzle",
+      "Dry",
+      "Dry and Mostly Cloudy",
+      "Dry and Partly Cloudy",
+      "Foggy",
+      "Humid and Mostly Cloudy",
+      "Humid and Overcast",
+      "Humid and Partly Cloudy",
+      "Light Rain",
+      "Mostly Cloudy",
+      "Overcast",
+      "Partly Cloudy",
+      "Rain",
+      "Windy",
+      "Windy and Dry",
+      "Windy and Foggy",
+      "Windy and Mostly Cloudy",
+      "Windy and Overcast",
+      "Windy and Partly Cloudy"
+    ],
+    "Precip Type": [
+      "rain",
+      "snow",
+      "unknown"
+    ]
+  },
+  "feature_ranges": {
+    "Humidity": {
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.7348989663359357,
+      "median": 0.78
+    },
+    "Wind Speed (km/h)": {
+      "min": 0.0,
+      "max": 63.8526,
+      "mean": 10.810640140793963,
+      "median": 9.9659
+    },
+    "Visibility (km)": {
+      "min": 0.0,
+      "max": 16.1,
+      "mean": 10.347324929240148,
+      "median": 10.0464
+    },
+    "Pressure (millibars)": {
+      "min": 973.78,
+      "max": 1046.38,
+      "mean": 1016.8141401775864,
+      "median": 1016.55
+    }
+  },
+  "target_stats": {
+    "min": -21.822222222222223,
+    "max": 39.90555555555555,
+    "mean": 11.93267843751188,
+    "std": 9.551546320657026
+  }
+}
